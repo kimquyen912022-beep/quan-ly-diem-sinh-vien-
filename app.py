@@ -55,7 +55,7 @@ col4.metric("Số SV đạt (≥ 5)", f"{so_sv_dat}/10")
 st.subheader("🔍 Tra cứu sinh viên")
 selected_student = st.selectbox("Chọn sinh viên để xem chi tiết:", df['Ho_ten'])
 
-student_info = df[df['Ho_ten'] == selected_student].iloc
+student_info = df[df['Ho_ten'] == selected_student].iloc [0] 
 
 c1, c2, c3, c4, c5 = st.columns(5)
 c1.write(f"**Chuyên cần:** {student_info['Chuyen_can']}")
