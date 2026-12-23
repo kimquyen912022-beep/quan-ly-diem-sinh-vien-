@@ -77,7 +77,7 @@ st.pyplot(fig)
 st.markdown("---")
 st.markdown(
     "<p style='text-align: center; font-size: 12px; color: gray;'>"
-    "Ứng dụng được tạo bởi: <b>[Thái Nguyễn Kim Quyên ]</b> - MSSV: <b>[]</b>"
+    "Ứng dụng được tạo bởi: <b>Thái Nguyễn Kim Quyên </b> - MSSV: <b>082308006268</b>"
     "</p>", 
     unsafe_allow_html=True
 )
